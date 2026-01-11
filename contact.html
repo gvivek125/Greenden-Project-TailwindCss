@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav class="bg-green-100 p-3 flex items-center justify-between shadow-xl sticky top-0 z-10">
+
+        <h1 class="text-2xl">Greenden</h1>
+
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+            class="size-6 md:hidden">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </svg>
+
+
+        <ul class="flex gap-5 text-gray-600 hidden md:flex">
+            <li>
+                <a class="hover:underline hover: text-black" href="./index.html">Home</a>
+            </li>
+            <li>
+                <a class="hover:underline hover: text-black" href="./product.html">Products</a>
+            </li>
+
+            <li>
+                <a class="hover:underline hover: text-black" href="./contact.html">Contact</a>
+            </li>
+
+
+
+        </ul>
+
+    </nav>
+
+
+
+
+    <!-- Contact Section -->
+    <section class="min-h-screen bg-gradient-to-br from-green-50 to-green-100 flex items-center">
+        <div class="py-10 px-4 mx-auto max-w-6xl w-full">
+
+            <!-- Card -->
+            <div class="bg-white rounded-2xl shadow-2xl overflow-hidden grid grid-cols-1 md:grid-cols-2">
+
+                <!-- LEFT : FORM -->
+                <div class="p-6 md:p-10">
+                    <h2 class="mb-3 text-4xl font-extrabold text-green-800 text-center md:text-left">
+                        Contact Us
+                    </h2>
+
+                    <p class="mb-8 text-gray-500 sm:text-lg text-center md:text-left">
+                        Have a question about our plants or services?
+                        Fill the form and we’ll get back to you soon.
+                    </p>
+
+                    <form class="space-y-6">
+
+                        <!-- Email -->
+                        <div>
+                            <label class="block mb-2 text-sm font-semibold text-gray-700">
+                                Your Email
+                            </label>
+                            <input type="email"
+                                class="w-full p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-400"
+                                placeholder="you@example.com" required>
+                        </div>
+
+                        <!-- Subject -->
+                        <div>
+                            <label class="block mb-2 text-sm font-semibold text-gray-700">
+                                Subject
+                            </label>
+                            <input type="text"
+                                class="w-full p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-400"
+                                placeholder="How can we help you?" required>
+                        </div>
+
+                        <!-- Message -->
+                        <div>
+                            <label class="block mb-2 text-sm font-semibold text-gray-700">
+                                Message
+                            </label>
+                            <textarea rows="5"
+                                class="w-full p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-400"
+                                placeholder="Type your message here..."></textarea>
+                        </div>
+
+                        <!-- Button -->
+                        <button
+                            class="w-full bg-gradient-to-r from-green-600 to-green-500 text-white px-8 py-3 rounded-lg font-semibold hover:scale-105 transition-transform duration-300 shadow-lg">
+                            Send Message
+                        </button>
+
+                    </form>
+                </div>
+
+                <!-- RIGHT : IMAGE -->
+                <div class="hidden md:block">
+                    <img src="./images/view-green-palm-tree-species-with-beautiful-foliage.jpg" alt="Plants"
+                        class="h-full w-full object-cover">
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+    <!-- Footer -->
+    <section class="bg-green-100 p-10">
+        <h1 class="text-4xl font-bold">Greenden</h1>
+        <p>The Standard chunk of lorem ipsum used since the 1500s is reprodused below for those interest</p>
+        <p>@ 2026 Greenday.com</p>
+
+    </section>
+
+</body>
+
+</html>
